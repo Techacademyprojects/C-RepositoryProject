@@ -1,0 +1,88 @@
+C# Projects
+
+These are projects I built using C# and the .NET Framework while learning backend web development and object-oriented programming.
+
+Projects
+🚗 Car Insurance MVC Application
+
+This is an ASP.NET MVC web application that simulates a car insurance website.
+
+Features:
+
+Users enter personal and vehicle information
+
+Application calculates an insurance quote using business logic
+
+Stores customer quote data in a database using Entity Framework
+
+Admin page to view all issued insurance quotes
+
+Skills Used:
+
+ASP.NET MVC
+
+C#
+
+Entity Framework
+
+SQL Database
+
+Razor Views
+
+CRUD Operations
+
+🏈 NFL Stats Data App
+
+This project is a data visualization application that stores and displays football statistics.
+
+Features:
+
+Stores player or team statistics
+
+Displays organized data for easy viewing
+
+Demonstrates working with structured data
+
+Skills Used:
+
+C#
+
+Data handling
+
+Application logic
+
+💻 Technologies Learned
+
+C# Programming
+
+Object-Oriented Programming (OOP)
+
+ASP.NET MVC
+
+Entity Framework
+
+SQL Server
+
+Visual Studio
+
+Git & GitHub
+
+👨‍💻 Author
+
+Cristopher Blanco
+Aspiring Software Developer focused on backend development using C# and .NET.
+
+
+
+Project 1 — Car Insurance Web Application
+
+A full ASP.NET MVC web application that calculates car insurance quotes based on user information. Includes database storage and an admin dashboard.
+
+Technologies: C#, ASP.NET MVC, Entity Framework, SQL
+
+
+Project 2 — NFL Stats Application
+
+A data-based application used to store and display football statistics.
+
+Technologies: C#, Data Management
